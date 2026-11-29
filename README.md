@@ -10,7 +10,7 @@ Desenvolvedor .NET Júnior<br>Estudante de Engenharia de Software (UniCesumar)<b
 
 # 🚀 Projeto em destaque:
 **[Trocado](https://github.com/DevBruno1/Trocado-Financas)**: app de finanças pessoais em .NET 10 + Blazor, no ar em **[trocado.pages.dev](https://trocado.pages.dev)**<br>
-API com ASP.NET Core, Identity + JWT, PostgreSQL, 421 testes e CI/CD com GitHub Actions
+API com ASP.NET Core, Identity + JWT, PostgreSQL, 444 testes e CI/CD com GitHub Actions
 
 [![Trocado](https://raw.githubusercontent.com/DevBruno1/Trocado-Financas/main/docs/images/01-painel-escuro.jpg)](https://trocado.pages.dev)
 
